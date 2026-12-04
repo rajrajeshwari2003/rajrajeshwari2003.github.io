@@ -118,6 +118,19 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
   <div class="grid">
 
     <article class="card">
+      <div class="tag">Generative AI · RAG · Live demo</div>
+      <h3>RAG Document Q&amp;A with Hybrid Retrieval</h3>
+      <p>Ask questions about documents and get short answers with numbered citations. If the documents don't contain the answer, it says so instead of guessing.</p>
+      <div><span class="metric">Recall@5 98.2%</span><span class="metric">Recall@1 88.0%</span></div>
+      <ul>
+        <li>BM25 + FAISS vector search fused with RRF, then cross-encoder reranking</li>
+        <li>Benchmarked on 500 labelled SQuAD 2.0 questions: +8.4 pts top-1 accuracy over the best single retriever</li>
+      </ul>
+      <div class="chips"><span class="chip">Sentence-Transformers</span><span class="chip">FAISS</span><span class="chip">BM25</span><span class="chip">Groq LLM</span><span class="chip">Streamlit</span></div>
+      <div class="links"><a href="https://rag-document-app-fybhiobkncnavxypwj5ush.streamlit.app" target="_blank">Live demo</a><a href="https://github.com/rajrajeshwari2003/rag-document-qa" target="_blank">Code</a></div>
+    </article>
+
+    <article class="card">
       <div class="tag">Generative AI · Multi-agent</div>
       <h3>AI Multi-Agent Research Assistant</h3>
       <p>A LangGraph supervisor sends each research question through Planner, Retriever, Analyst and Summarizer agents. Their answers are grounded in your own documents through a FAISS RAG pipeline.</p>
@@ -146,25 +159,15 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
       <div class="tag">Machine Learning · Business</div>
       <h3>Customer Churn Prediction System</h3>
       <p>Finds telecom customers likely to leave, and explains why with SHAP, so retention teams know who to contact and what to offer.</p>
+      <div><span class="metric">ROC-AUC 0.844</span><span class="metric">Recall 0.74</span></div>
       <ul>
-        <li>Telco dataset with 7,000+ customers; class imbalance handled with SMOTE</li>
-        <li>Logistic Regression, Random Forest, XGBoost and LightGBM compared on recall and F1</li>
+        <li>Top 20% riskiest customers contain 50% of all churners</li>
+        <li>4 models compared with stratified CV; SMOTE inside the pipeline; FastAPI + Streamlit</li>
       </ul>
-      <div class="chips"><span class="chip">XGBoost</span><span class="chip">LightGBM</span><span class="chip">SHAP</span><span class="chip">SMOTE</span><span class="chip">Streamlit</span></div>
-      <div class="links"><a href="https://github.com/rajrajeshwari2003/Customer-Churn-Prediction-System" target="_blank">Code</a></div>
+      <div class="chips"><span class="chip">XGBoost</span><span class="chip">SHAP</span><span class="chip">SMOTE</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span></div>
+      <div class="links"><a href="https://github.com/rajrajeshwari2003/customer-churn-prediction" target="_blank">Code</a></div>
     </article>
 
-    <article class="card">
-      <div class="tag">Generative AI · RAG</div>
-      <h3>Intelligent Document Q&amp;A</h3>
-      <p>Upload PDFs, Word files or notes and ask questions in plain English. Answers come from the most relevant passages, retrieved with a LangChain LCEL pipeline.</p>
-      <ul>
-        <li>Recursive chunking with all-MiniLM-L6-v2 embeddings and a FAISS index</li>
-        <li>Switchable Gemini / OpenAI backend, with automated pipeline tests</li>
-      </ul>
-      <div class="chips"><span class="chip">LangChain LCEL</span><span class="chip">Hugging Face</span><span class="chip">FAISS</span><span class="chip">Gemini</span></div>
-      <div class="links"><a href="https://github.com/rajrajeshwari2003/intelligent-document-qa-rag" target="_blank">Code</a></div>
-    </article>
 
   </div>
 </div></section>

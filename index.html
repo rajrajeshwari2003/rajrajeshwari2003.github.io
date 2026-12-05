@@ -107,8 +107,8 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
   <div class="stats">
     <div class="stat"><b>8.6</b><span>B.E. CGPA (VTU)</span></div>
     <div class="stat"><b>10/10</b><span>Diploma CGPA</span></div>
-    <div class="stat"><b>0.89</b><span>Best ROC-AUC (health risk model)</span></div>
-    <div class="stat"><b>10+</b><span>ML models built and evaluated</span></div>
+    <div class="stat"><b>98.2%</b><span>Recall@5, RAG retriever (500 questions)</span></div>
+    <div class="stat"><b>2</b><span>Live ML / GenAI apps</span></div>
   </div>
 </div></header>
 
@@ -145,13 +145,12 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
     <article class="card">
       <div class="tag">Machine Learning · Healthcare</div>
       <h3>VitalScan AI: Multi-Disease Risk Prediction</h3>
-      <p>Predicts heart disease, diabetes and chronic kidney disease risk from clinical records, with a FastAPI backend and a Streamlit app for real-time predictions.</p>
-      <div><span class="metric">ROC-AUC 0.89</span><span class="metric">F1 0.88</span></div>
+      <p>Predicts heart disease, diabetes and chronic kidney disease risk from clinical records, served through a FastAPI backend with an HTML/JavaScript web form.</p>
       <ul>
-        <li>EDA, correlation analysis, scaling and encoding of clinical features</li>
-        <li>Logistic Regression, Decision Tree and Random Forest models tuned with GridSearchCV</li>
+        <li>EDA, correlation analysis, scaling and SMOTE class balancing on 3 clinical datasets</li>
+        <li>Logistic Regression and Random Forest compared for each disease</li>
       </ul>
-      <div class="chips"><span class="chip">Scikit-learn</span><span class="chip">Pandas</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span></div>
+      <div class="chips"><span class="chip">Scikit-learn</span><span class="chip">Pandas</span><span class="chip">SMOTE</span><span class="chip">FastAPI</span></div>
       <div class="links"><a href="https://github.com/rajrajeshwari2003/health-risk-prediction" target="_blank">Code</a></div>
     </article>
 

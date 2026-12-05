@@ -145,10 +145,11 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;bord
     <article class="card">
       <div class="tag">Machine Learning · Healthcare</div>
       <h3>VitalScan AI: Multi-Disease Risk Prediction</h3>
+      <div><span class="metric">Kidney ROC-AUC 0.96</span><span class="metric">Heart ROC-AUC 0.91</span></div>
       <p>Predicts heart disease, diabetes and chronic kidney disease risk from clinical records, served through a FastAPI backend with an HTML/JavaScript web form.</p>
       <ul>
-        <li>EDA, correlation analysis, scaling and SMOTE class balancing on 3 clinical datasets</li>
-        <li>Logistic Regression and Random Forest compared for each disease</li>
+        <li>Fixed data leakage: split before SMOTE, removed 723 duplicate patient rows</li>
+        <li>Logistic Regression vs Random Forest, tuned with 5-fold GridSearchCV</li>
       </ul>
       <div class="chips"><span class="chip">Scikit-learn</span><span class="chip">Pandas</span><span class="chip">SMOTE</span><span class="chip">FastAPI</span></div>
       <div class="links"><a href="https://github.com/rajrajeshwari2003/health-risk-prediction" target="_blank">Code</a></div>
